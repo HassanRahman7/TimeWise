@@ -1,0 +1,13 @@
+/* index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth background and text transitions */
+html {
+  @apply bg-white text-gray-800 transition-colors duration-300;
+}
+
+html.dark {
+  @apply bg-[#111827] text-white;
+}
